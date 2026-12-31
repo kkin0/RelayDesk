@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#126c59">
+<meta name="relay" content="standalone">
+<title>接续 · RelayDesk</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./app.css">
+<link rel="stylesheet" href="./features.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到工作区</a>
+<div id="app"><div class="splash">正在打开接续…</div></div>
+<dialog id="modal" aria-labelledby="modalTitle"></dialog>
+<div id="notice" role="status" aria-live="polite" aria-atomic="true"></div>
+<div id="busy" hidden><span></span><strong>正在读取</strong></div>
+<input id="backupInput" type="file" accept=".json,application/json" hidden>
+<input id="folderInput" type="file" webkitdirectory multiple hidden>
+<noscript>请使用支持 JavaScript 的现代浏览器打开接续。</noscript>
+<script type="module" src="./app.mjs"></script>
+</body>
+</html>

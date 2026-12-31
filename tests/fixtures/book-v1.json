@@ -1,0 +1,172 @@
+{
+  "format": "RelayDesk",
+  "version": 1,
+  "revision": 0,
+  "projects": [
+    {
+      "id": "legacy-demo",
+      "name": "旧格式演练（虚构）",
+      "mode": "portable",
+      "goal": "为徒步爱好者做一本离线可用的自然观察手册。",
+      "root": "旧格式演练",
+      "tone": "pine",
+      "createdAt": 1796194800000,
+      "updatedAt": 1798538520000,
+      "pinned": false,
+      "archived": false,
+      "snapshot": {
+        "scannedAt": 1798624680000,
+        "count": 3,
+        "latest": 1798537320000,
+        "totalBytes": 8187,
+        "files": [
+          {
+            "path": "src/views/MapView.vue",
+            "size": 5490,
+            "time": 1798537320000
+          },
+          {
+            "path": "src/lib/geo.ts",
+            "size": 1832,
+            "time": 1798533480000
+          },
+          {
+            "path": "docs/field-test.md",
+            "size": 865,
+            "time": 1798529640000
+          }
+        ],
+        "languages": [
+          {
+            "name": "Vue",
+            "count": 1
+          },
+          {
+            "name": "TypeScript",
+            "count": 1
+          },
+          {
+            "name": "Markdown",
+            "count": 1
+          }
+        ],
+        "signals": [
+          {
+            "kind": "fixme",
+            "path": "src/views/MapView.vue",
+            "line": 84,
+            "text": "断网重连后，地图缩放级别偶尔会重置"
+          },
+          {
+            "kind": "todo",
+            "path": "docs/field-test.md",
+            "line": 9,
+            "text": "在林区弱网下走完一条完整路线，记录耗电"
+          }
+        ],
+        "about": {
+          "summary": "用地图记录徒步路线、沿途的植物和野外观察。",
+          "stack": [
+            "Vue",
+            "TypeScript",
+            "Vite"
+          ],
+          "commands": [
+            {
+              "label": "本地开发",
+              "command": "npm run dev"
+            },
+            {
+              "label": "运行测试",
+              "command": "npm test"
+            }
+          ]
+        },
+        "git": null,
+        "report": {
+          "skipped": 4,
+          "errors": 0,
+          "sampled": 3,
+          "textBytes": 8187,
+          "limited": false,
+          "textLimited": false,
+          "signalLimited": false
+        }
+      },
+      "scans": [
+        {
+          "time": 1798624680000,
+          "since": 1798453320000,
+          "total": 3,
+          "uncertain": false,
+          "counts": {
+            "modified": 2,
+            "added": 1,
+            "deleted": 0
+          },
+          "changes": [
+            {
+              "path": "src/views/MapView.vue",
+              "status": "modified",
+              "size": 5490
+            },
+            {
+              "path": "src/lib/geo.ts",
+              "status": "modified",
+              "size": 1832
+            },
+            {
+              "path": "docs/field-test.md",
+              "status": "added",
+              "size": 865
+            }
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "id": "old-task-a",
+          "text": "验证离线地图在弱网下的表现",
+          "createdAt": 1798538280000,
+          "doneAt": 0,
+          "star": true,
+          "due": "2026-12-31",
+          "detail": "分别试试飞行模式、弱网切换和冷启动。检查已经下载的区域。",
+          "source": null
+        },
+        {
+          "id": "old-task-b",
+          "text": "补齐轨迹导入的边界测试",
+          "createdAt": 1798441200000,
+          "doneAt": 0,
+          "star": false,
+          "due": "2027-01-01",
+          "detail": "空路径、重复点、海拔缺失和超大文件。",
+          "source": null
+        }
+      ],
+      "notes": [
+        {
+          "id": "old-note",
+          "body": "地图已经能在离线时显示路线和观察点。切换网络后，偶尔会跳回默认缩放级别。",
+          "createdAt": 1798538520000,
+          "updatedAt": 0,
+          "type": "progress",
+          "next": "从 MapView.vue 的重连事件开始排查，复现缩放重置的问题。"
+        }
+      ],
+      "handoffs": [
+        {
+          "id": "old-handoff",
+          "preset": "resume",
+          "title": "旧交接稿",
+          "text": "保留早期用户记录。",
+          "createdAt": 1798538520000
+        }
+      ],
+      "dismissed": []
+    }
+  ],
+  "current": "legacy-demo",
+  "demoHidden": true
+}
