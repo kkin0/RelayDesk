@@ -14,7 +14,24 @@ function within(base,child) {
   const rel=path.relative(base,child)
   return rel==='' || (rel!=='..' && !rel.startsWith('..'+path.sep) && !path.isAbsolute(rel))
 }
-export async function folder(raw, dataHome) {
+// 对输入目录和存档目录使用同一种路径表示，消除 Windows 短文件名和目录联接的差异。
+// 首次保存之前存档目录可能不存在，此时解析最近的已有父目录，再接回缺失部分。
+async function storagePath(home) {
+  if (!home) return null
+  let dir=path.resolve(home)
+  const missing=[]
+  for (;;) {
+    try {return path.join(await realpath(dir), ...missing)}
+    catch (e) {
+      const parent=path.dirname(dir)
+      if (e.code!=='ENOENT' || parent===dir)
+        throw new SafeError('无法确认应用数据目录的位置，请检查存储目录和权限。')
+      missing.unshift(path.basename(dir))
+      dir=parent
+    }
+  }
+}
+async function resolveSelection(raw, dataHome) {
   if (typeof raw!=='string' || !raw.trim() || raw.length>2048 || /[\x00-\x1f]/.test(raw))
     throw new SafeError('请选择一个本地项目文件夹。')
   const value = raw.trim().replace(/^"(.*)"$/,'$1')
@@ -25,23 +42,30 @@ export async function folder(raw, dataHome) {
     target = await realpath(value)
     if (!(await stat(target)).isDirectory()) throw Error()
   } catch { throw new SafeError('找不到该文件夹或没有读取权限，请检查路径。') }
+  const home = await storagePath(dataHome)
   const root = path.parse(target).root
   const folders = [root,homedir(),...(process.platform==='win32' ?
     [process.env.WINDIR,process.env.ProgramData,process.env.LOCALAPPDATA,process.env.APPDATA,process.env.ProgramFiles] :
     ['/etc','/var','/proc','/sys','/dev','/usr','/home','/Users'])]
   if (folders.filter(Boolean).some(x=>norm(target)===norm(x)) || /^[\\/]{2}/.test(target) ||
       target.split(/[\\/]/).some(part=>/^\.(?:git|ssh|aws|gnupg|codex|kube|azure|config)$/i.test(part)) ||
-      dataHome && within(dataHome,target))
+      home && within(home,target))
     throw new SafeError('请选择具体的项目子目录。不能选择整个磁盘、个人主目录或应用数据目录。')
-  return target
+  return {root:target,home}
+}
+export async function folder(raw, dataHome) {
+  return (await resolveSelection(raw,dataHome)).root
 }
 export async function scan(raw, { dataHome, skipGit=false, exclusions='', preview=false }={}) {
   if(typeof exclusions!=='string'||exclusions.length>3000)throw new SafeError('请检查排除规则，最长 3000 字。')
   let filter
   try {filter=compileExclusions(exclusions)}
   catch(e){throw new SafeError(e.message)}
-  const root = await folder(raw,dataHome)
-  const {git,allowed} = skipGit ? {git:null} : await repository(root,filter.matches,preview)
+  const {root,home} = await resolveSelection(raw,dataHome)
+  const containsHome=home && within(root,home)
+  const isStoredFile=file=>containsHome && within(home,path.join(root,file))
+  const skipPath=file=>filter.matches(file) || isStoredFile(file)
+  const {git,allowed} = skipGit ? {git:null} : await repository(root,skipPath,preview)
   const report=newReport(), entries=[], queue=[['',0]]
   let visited=0
   walk: for (let index=0; index<queue.length; index++) {
@@ -61,8 +85,8 @@ export async function scan(raw, { dataHome, skipGit=false, exclusions='', previe
       if (++visited>LIMITS.entries || entries.length>=LIMITS.files) { report.limited=true; break walk }
       if (excluded(file) || item.isSymbolicLink()) {report.skipped++;continue}
       if (filter.matches(file)) {report.skipped++;report.customSkipped++;continue}
+      if (isStoredFile(file)) {report.skipped++; continue}
       const abs=path.join(root,file)
-      if (dataHome && within(dataHome,abs)) {report.skipped++; continue}
       if (item.isDirectory()) {
         if (depth>=LIMITS.depth) { report.limited=true; continue }
         queue.push([file,depth+1])

@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { mkdtemp, mkdir, readFile, writeFile, lstat, readdir, rm, rename } from 'node:fs/promises'
+import { mkdtemp, mkdir, readFile, writeFile, lstat, readdir, rm, rename, realpath, symlink } from 'node:fs/promises'
 import path from 'node:path'
 import { tmpdir } from 'node:os'
 import { execFileSync } from 'node:child_process'
@@ -203,10 +203,51 @@ test('Git 排除不保留改名来源、已暂存和未跟踪的私密路径',as
 test('访问边界拒绝盘符根目录、共享地址和当前数据目录',async t=>{
   const d=await sandbox(t)
   for(const str of ['','../hello',path.parse(d).root,'//127.0.0.1/missing','\\\\server\\share',d])
-    await assert.rejects(folder(str,d))
+    await assert.rejects(folder(str,d), '应拒绝的目录类型：'+(str===d?'当前数据目录':str))
   assert.equal(excluded('中文/样例.ts'),false)
   for(const name of ['.env','.git/file','../x','/tmp/f','C:\\demo','leaf/credentials.json','logs/x','~/keys','a/secret.ts'])
     assert.equal(excluded(name),true,name)
+})
+// Windows 使用无需管理员权限的目录联接，在没有启用 8.3 短名的机器上也能模拟路径别名。
+async function aliasedStore(t) {
+  const dir=await sandbox(t)
+  const root=path.join(dir,'工作目录')
+  const data=path.join(root,'工作台存档')
+  const alias=path.join(dir,'入口')
+  await put(data,'备份/记录.md','- [ ] 存档中的私人内容')
+  await put(root,'工作台存档副本/公开.md','- [ ] 允许读取')
+  await symlink(root,alias,process.platform==='win32'?'junction':'dir')
+  return {root,data,home:path.join(alias,'工作台存档')}
+}
+test('应用数据目录及其子目录使用不同路径别名时仍拒绝扫描', async t=>{
+  const {root,data,home}=await aliasedStore(t)
+  assert.equal(await folder(root,home),await realpath(root))
+  for (const candidate of [data,home,path.join(data,'备份'),path.join(home,'备份')]) {
+    await assert.rejects(folder(candidate,home),/应用数据目录/)
+    await assert.rejects(scan(candidate,{dataHome:home,preview:true}),/应用数据目录/)
+  }
+  await assert.rejects(folder(home,data),/应用数据目录/)
+})
+test('预览和正式扫描跳过别名指向的存档，保留同名前缀的邻居，允许首次使用',async t=>{
+  const {root,home}=await aliasedStore(t)
+  const options={dataHome:home,skipGit:true}
+  const preview=await scan(root,{...options,preview:true})
+  assert.deepEqual(preview.inspection.paths.map(x=>x.path),['工作台存档副本/公开.md'])
+  const {snapshot}=await scan(root,options)
+  assert.deepEqual(snapshot.files.map(x=>x.path),['工作台存档副本/公开.md'])
+  assert.doesNotMatch(JSON.stringify(snapshot),/私人内容|备份\/记录/)
+  const fresh=path.join(home,'尚未创建','数据')
+  assert.equal(await folder(root,fresh),await realpath(root))
+  await assert.rejects(lstat(fresh),{code:'ENOENT'})
+})
+test('Git 变化列表也排除路径别名指向的应用存档',async t=>{
+  try{execFileSync('git',['--version'],{windowsHide:true})}catch{return t.skip('需要本机 Git')}
+  const {root,home}=await aliasedStore(t)
+  runGit(root,'init','-b','main')
+  const {snapshot}=await scan(root,{dataHome:home})
+  assert.equal(snapshot.git.available,true)
+  assert.deepEqual(snapshot.git.changes.map(x=>x.path),['工作台存档副本/公开.md'])
+  assert.doesNotMatch(JSON.stringify(snapshot),/私人内容|备份\/记录/)
 })
 test('Git 解析处理改名、冲突、文件名空格和空字节分隔',()=>{
   const a=parseStatus('R  新 名.txt\0旧 名.txt\0UU z.md\0?? .env\0')

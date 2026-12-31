@@ -22,6 +22,7 @@ core/store.mjs
 core/validate.mjs
 docs/assets/overview.png
 docs/releases/v1.0.0.md
+docs/releases/v1.0.1.md
 docs/任务一-项目线索.md
 docs/任务三-工作回执.md
 docs/任务二-周回顾.md

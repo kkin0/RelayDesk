@@ -2,7 +2,7 @@
 
 A local-first workspace for returning to unfinished projects. Find the last decision, inspect changed files, and turn a short note into a handoff for a teammate or a coding assistant. The interface is currently in Simplified Chinese.
 
-[简体中文](README.md) · [Release notes](docs/releases/v1.0.0.md) · [Security](SECURITY.md) · [MIT license](LICENSE)
+[简体中文](README.md) · [Release notes](docs/releases/v1.0.1.md) · [Security](SECURITY.md) · [MIT license](LICENSE)
 
 ![RelayDesk showing a fictional hiking notebook, open tasks, changes, a next step and activity](docs/assets/overview.png)
 

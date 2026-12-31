@@ -8,11 +8,13 @@ import assert from 'node:assert/strict'
 import {pathToFileURL,fileURLToPath} from 'node:url'
 import path from 'node:path'
 import { createRelay } from '../server.mjs'
-import { mkdir, mkdtemp, writeFile, readFile, rename } from 'node:fs/promises'
+import { mkdir, mkdtemp, writeFile, readFile, rename, realpath } from 'node:fs/promises'
 const root=await mkdtemp(path.join(tmpdir(),'relaydesk-qa-'))
 const cwd=path.join(root,'本地 样本')
 const data=path.join(root,'存档')
 await mkdir(cwd)
+// 表单仍传入原始路径。服务端保存的是解析后的目录，Windows 临时目录可能使用 8.3 短名。
+const savedRoot=await realpath(cwd)
 const put=(name,v)=>writeFile(path.join(cwd,name),v,'utf8')
 await put('README.md','# 样例项目\n\n用来整理航线资料。\n- [ ] 新增文档资料\n- [x] 打包\n')
 await put('代码.ts','// FIXME：测试坐标\n// TODO: token=privateExample123\n// TODO: <svg onload=alert(1)>example\n')
@@ -326,7 +328,9 @@ for(const variant of process.argv[2]?[process.argv[2]]:['native','offline']){
   ok(variant+' 重新关联时恢复排除规则')
   if(native){
     const b=JSON.parse(await readFile(path.join(data,'projects.json'),'utf8'))
-    assert.equal(b.projects.find(p=>p.root===cwd).snapshot.git,null)
+    const project=b.projects.find(p=>p.root===savedRoot)
+    assert.ok(project,'本机项目应按实际目录路径保存')
+    assert.equal(project.snapshot.git,null)
     await act('manage');await loc('#modal [data-act=attach]').click()
     assert.equal(await loc('[name=git]').isChecked(),false)
     await act('close')
@@ -362,7 +366,7 @@ for(const variant of process.argv[2]?[process.argv[2]]:['native','offline']){
     const withPaths=path.join(root,'带有根路径的本机版备份.json')
     const event=page.waitForEvent('download');await act('export')
     await (await event).saveAs(withPaths)
-    assert.ok(JSON.parse(await readFile(withPaths,'utf8')).projects.some(p=>p.root===cwd))
+    assert.ok(JSON.parse(await readFile(withPaths,'utf8')).projects.some(p=>p.root===savedRoot))
     fromNative=withPaths
     await loc('#paths').uncheck()
     ok('本机版明确勾选后才导出完整路径')
@@ -412,7 +416,7 @@ for(const variant of process.argv[2]?[process.argv[2]]:['native','offline']){
     const portable=await download('export')
     const imported=JSON.parse(await readFile(portable,'utf8'))
     assert.equal(imported.projects.filter(p=>p.name.includes('研发组')).length,3)
-    assert.ok(!imported.projects.some(p=>p.root===cwd||p.mode==='local'))
+    assert.ok(!imported.projects.some(p=>p.root===cwd||p.root===savedRoot||p.mode==='local'))
     assert.ok(imported.projects.find(p=>p.name.includes('副本 2')&&p.name.includes('研发组'))?.milestones.length===1)
     ok('本机版带路径备份导入单文件版，再导出保留快照、移除本机路径')
     await page.goto(origin)
@@ -423,7 +427,7 @@ for(const variant of process.argv[2]?[process.argv[2]]:['native','offline']){
     await assertText('.cards','副本 2')
     const nativeBook=JSON.parse(await readFile(path.join(data,'projects.json'),'utf8'))
     assert.ok(nativeBook.projects.length>imported.projects.length)
-    assert.equal(nativeBook.projects.filter(p=>p.root===cwd).length,1)
+    assert.equal(nativeBook.projects.filter(p=>p.root===savedRoot).length,1)
     ok('单文件版回迁本机版，原有本机项目保留且不重复绑定目录')
   }
   const legacy=fileURLToPath(new URL('../tests/fixtures/book-v1.json',import.meta.url))

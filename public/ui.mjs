@@ -342,7 +342,7 @@ function guide(){
     ['book','03','记下停靠点','离开前写一条日志。用一两句话交代现在的进度和下一步要打开的文件，下次就能从这里接着做。'],
     ['handoff','04','整理交接稿','选择继续开发、代码审查或进展小结。核对勾选的资料，编辑成稿，再复制给 Qoder 或保存 Markdown。']
   ]
-  return pageTitle('使用指南','接续 · RelayDesk 1.0　一个在本机工作的项目记忆工具。',btn('add','添加项目','plus','btn primary'))+
+  return pageTitle('使用指南','接续 · RelayDesk 1.0.1　一个在本机工作的项目记忆工具。',btn('add','添加项目','plus','btn primary'))+
   `<div class="guide-cards">${blocks.map(([icon,index,title,body])=>`<section class="panel guide-card"><div>${ico(icon,20)}<span>${index}</span></div><h2>${title}</h2><p>${body}</p></section>`).join('')}</div>
   <section class="panel info-panel guide-long">${panelTitle('help','常见问题')}<div class="panel-body">
     <details open><summary>本机版和单文件版有什么差别？</summary><p>本机版由启动接续.cmd 打开，使用本机 Node.js 22 及以上，可读取 Git。单文件版使用浏览器的文件夹选择器和本地数据库，不读取 Git 历史，关闭页面后再次扫描可能需要重新选择相同目录。两版之间请用数据管理里的 JSON 备份迁移。</p></details>
