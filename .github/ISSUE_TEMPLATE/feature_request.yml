@@ -1,0 +1,27 @@
+name: 功能建议 · Feature request
+description: 描述你的使用场景、遇到的困难和希望实现的结果。
+title: "[Idea] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请先查看 docs/后续计划.md 和已有 Issue。示例请使用虚构资料。
+  - type: textarea
+    id: context
+    attributes:
+      label: 你在做什么，哪里不方便？
+      description: 说明你使用哪个版本，在哪个步骤遇到困难。
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: 什么结果能解决这个问题？
+      description: 试着给出一个具体例子，方便判断改动是否有效。
+    validations:
+      required: true
+  - type: textarea
+    id: concerns
+    attributes:
+      label: 其他考虑
+      description: 可补充已尝试的方法、数据保留、离线使用或隐私方面的限制。

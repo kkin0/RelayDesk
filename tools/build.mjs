@@ -5,7 +5,7 @@ import path from 'node:path'
 import { Script } from 'node:vm'
 const project=fileURLToPath(new URL('../',import.meta.url))
 const destination=process.argv[2]?path.resolve(process.argv[2]):path.join(project,'dist','接续工作台.html')
-const source=filename=>readFile(path.join(project,filename),'utf8')
+const source=async filename=>(await readFile(path.join(project,filename),'utf8')).replace(/\r\n/g,'\n')
 const modules=new Map(),bundled=[]
 async function bundle(file){
   if(modules.has(file))return modules.get(file)
@@ -29,6 +29,10 @@ const script='"use strict";\n\n'+bundled.join('\n\n')
 new Script(script,{filename:'relaydesk-bundle.js'})
 if (/<\/script/i.test(script))throw Error('请转义 HTML 脚本结束标记。')
 let html=await source('public/index.html')
+const license=(await source('LICENSE')).trim()
+if (!license.startsWith('MIT License') || license.includes('--')) throw Error('请检查 LICENSE 内容。')
+// 单文件版会单独分发，随文件保留完整的版权与许可声明。
+html=html.replace('</head>',()=>'\n<!--\n'+license+'\n-->\n</head>')
 for(const css of ['app','features']){
   const data=await source('public/'+css+'.css')
   html=html.replace('<link rel="stylesheet" href="./'+css+'.css">',()=>'<style>\n'+data+'\n</style>')

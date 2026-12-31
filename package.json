@@ -2,12 +2,20 @@
   "name": "relaydesk",
   "version": "1.0.0",
   "private": true,
+  "license": "MIT",
   "type": "module",
-  "description": "接续 · 本地项目工作台",
+  "description": "接续 · 本地优先的中文项目工作台，整理待办、Git 变化和面向 AI 的交接稿。",
+  "keywords": ["local-first", "project-management", "markdown", "git", "developer-tools", "offline"],
   "engines": { "node": ">=22" },
   "scripts": {
     "start": "node server.mjs --open",
     "test": "node --test tests/*.test.mjs",
-    "build": "node tools/build.mjs"
+    "check": "node tools/check.mjs",
+    "build": "node tools/build.mjs",
+    "test:browser": "node tools/browser-check.mjs && node tools/layout-check.mjs",
+    "release": "python tools/release.py"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
   }
 }

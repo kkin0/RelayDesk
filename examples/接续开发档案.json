@@ -1,0 +1,1066 @@
+{
+  "format": "RelayDesk",
+  "version": 2,
+  "revision": 0,
+  "current": "relaydesk-2026-12-31",
+  "projects": [
+    {
+      "id": "relaydesk-2026-12-31",
+      "name": "接续 · 开发档案",
+      "mode": "portable",
+      "goal": "让搁置的项目能快速接上进度，保留每次交给 Qoder 的任务、验证结果和下一步。",
+      "root": "",
+      "tone": "lake",
+      "exclusions": "",
+      "createdAt": 1798686980730,
+      "updatedAt": 1798695283855,
+      "pinned": false,
+      "archived": false,
+      "snapshot": {
+        "files": [
+          {
+            "path": "docs/协作与验收.md",
+            "size": 5187,
+            "time": 1798695201025
+          },
+          {
+            "path": "tools/browser-check.mjs",
+            "size": 23997,
+            "time": 1798695089641
+          },
+          {
+            "path": "public/app.mjs",
+            "size": 62458,
+            "time": 1798695089031
+          },
+          {
+            "path": "docs/后续计划.md",
+            "size": 2862,
+            "time": 1798695058594
+          },
+          {
+            "path": "README.md",
+            "size": 11768,
+            "time": 1798695057973
+          },
+          {
+            "path": "tests/migration.test.mjs",
+            "size": 2867,
+            "time": 1798695020484
+          },
+          {
+            "path": "tests/fixtures/book-v1.json",
+            "size": 4523,
+            "time": 1798694995606
+          },
+          {
+            "path": "core/store.mjs",
+            "size": 2917,
+            "time": 1798694994568
+          },
+          {
+            "path": "public/bridge.mjs",
+            "size": 6673,
+            "time": 1798694993857
+          },
+          {
+            "path": "server.mjs",
+            "size": 7898,
+            "time": 1798694993141
+          },
+          {
+            "path": "core/validate.mjs",
+            "size": 6105,
+            "time": 1798694992234
+          },
+          {
+            "path": "core/model.mjs",
+            "size": 14335,
+            "time": 1798694991190
+          },
+          {
+            "path": "docs/排除规则.md",
+            "size": 3554,
+            "time": 1798694945820
+          },
+          {
+            "path": "启动接续.cmd",
+            "size": 551,
+            "time": 1798694802306
+          },
+          {
+            "path": "tools/check.mjs",
+            "size": 2677,
+            "time": 1798694800621
+          },
+          {
+            "path": "tests/portable.test.mjs",
+            "size": 3216,
+            "time": 1798694689510
+          },
+          {
+            "path": "tools/layout-check.mjs",
+            "size": 8059,
+            "time": 1798694659499
+          },
+          {
+            "path": "public/app.css",
+            "size": 38888,
+            "time": 1798694658706
+          },
+          {
+            "path": "tests/local.test.mjs",
+            "size": 14642,
+            "time": 1798694514548
+          },
+          {
+            "path": "public/features.css",
+            "size": 9728,
+            "time": 1798694419044
+          },
+          {
+            "path": "core/scan.mjs",
+            "size": 4824,
+            "time": 1798694340677
+          },
+          {
+            "path": "core/history.mjs",
+            "size": 5266,
+            "time": 1798694339964
+          },
+          {
+            "path": "core/analyze.mjs",
+            "size": 3485,
+            "time": 1798694339242
+          },
+          {
+            "path": "tests/backup.test.mjs",
+            "size": 4734,
+            "time": 1798694054190
+          },
+          {
+            "path": "public/ui.mjs",
+            "size": 38178,
+            "time": 1798694017368
+          },
+          {
+            "path": "core/backup.mjs",
+            "size": 4343,
+            "time": 1798694015916
+          },
+          {
+            "path": "tests/milestone.test.mjs",
+            "size": 3900,
+            "time": 1798693752430
+          },
+          {
+            "path": "tests/handoff.test.mjs",
+            "size": 4557,
+            "time": 1798693454513
+          },
+          {
+            "path": "core/handoff.mjs",
+            "size": 3749,
+            "time": 1798693368575
+          },
+          {
+            "path": "tests/ignore.test.mjs",
+            "size": 10686,
+            "time": 1798692874502
+          },
+          {
+            "path": "core/ignore.mjs",
+            "size": 5438,
+            "time": 1798692794081
+          },
+          {
+            "path": "core/scope.mjs",
+            "size": 4207,
+            "time": 1798692708355
+          },
+          {
+            "path": "docs/任务四-扫描排除.md",
+            "size": 2879,
+            "time": 1798692300574
+          },
+          {
+            "path": "tests/workflow.test.mjs",
+            "size": 4919,
+            "time": 1798691398921
+          },
+          {
+            "path": "docs/真实回执样例.md",
+            "size": 1772,
+            "time": 1798691232178
+          },
+          {
+            "path": "docs/工作回执说明.md",
+            "size": 5678,
+            "time": 1798691084685
+          },
+          {
+            "path": "tests/receipt.test.mjs",
+            "size": 12022,
+            "time": 1798691056008
+          },
+          {
+            "path": "core/receipt.mjs",
+            "size": 9287,
+            "time": 1798691026370
+          },
+          {
+            "path": "docs/周回顾说明.md",
+            "size": 7748,
+            "time": 1798690804535
+          },
+          {
+            "path": "tests/review.test.mjs",
+            "size": 25336,
+            "time": 1798690569910
+          },
+          {
+            "path": "core/review.mjs",
+            "size": 14179,
+            "time": 1798690526785
+          },
+          {
+            "path": "tools/build.mjs",
+            "size": 2665,
+            "time": 1798690475740
+          },
+          {
+            "path": "public/index.html",
+            "size": 1063,
+            "time": 1798690364105
+          },
+          {
+            "path": "public/weekly.mjs",
+            "size": 5120,
+            "time": 1798690361542
+          },
+          {
+            "path": "docs/任务三-工作回执.md",
+            "size": 3267,
+            "time": 1798690193619
+          },
+          {
+            "path": "docs/线索说明.md",
+            "size": 6386,
+            "time": 1798689104477
+          },
+          {
+            "path": "tests/signals.test.mjs",
+            "size": 25742,
+            "time": 1798689066052
+          },
+          {
+            "path": "docs/任务二-周回顾.md",
+            "size": 3455,
+            "time": 1798689058960
+          },
+          {
+            "path": "core/signals.mjs",
+            "size": 38129,
+            "time": 1798689009255
+          },
+          {
+            "path": "docs/反馈一-解析回归.md",
+            "size": 967,
+            "time": 1798688537923
+          },
+          {
+            "path": "public/landscape.mjs",
+            "size": 6362,
+            "time": 1798688085660
+          },
+          {
+            "path": "public/art.mjs",
+            "size": 5623,
+            "time": 1798687807031
+          },
+          {
+            "path": "public/demo.mjs",
+            "size": 5372,
+            "time": 1798687671059
+          },
+          {
+            "path": "package.json",
+            "size": 311,
+            "time": 1798687185909
+          },
+          {
+            "path": "docs/任务一-项目线索.md",
+            "size": 2498,
+            "time": 1798686980730
+          }
+        ],
+        "count": 55,
+        "latest": 1798695201025,
+        "scannedAt": 1798695283848,
+        "totalBytes": 517052,
+        "git": null,
+        "languages": [
+          {
+            "name": "JavaScript",
+            "count": 36
+          },
+          {
+            "name": "Markdown",
+            "count": 13
+          },
+          {
+            "name": "JSON",
+            "count": 2
+          },
+          {
+            "name": "CSS",
+            "count": 2
+          },
+          {
+            "name": "Batch",
+            "count": 1
+          },
+          {
+            "name": "HTML",
+            "count": 1
+          }
+        ],
+        "signals": [
+          {
+            "path": "docs/后续计划.md",
+            "kind": "todo",
+            "line": 9,
+            "text": "用三个实际场景试用一周，分别选择写作、软件项目和无目录的手动计划。每次重新开始时记录从打开工作台到确定第一步用了多久。"
+          },
+          {
+            "path": "docs/后续计划.md",
+            "kind": "todo",
+            "line": 16,
+            "text": "从实际试用记录评估搜索是否够用，再决定要不要做全文索引。默认仍只检索已保存的数据。"
+          },
+          {
+            "path": "docs/后续计划.md",
+            "kind": "todo",
+            "line": 17,
+            "text": "为写作或研究项目增加参考资料索引。保留来源、页码和用户摘录，打开原文件前由用户明确选择。"
+          },
+          {
+            "path": "docs/后续计划.md",
+            "kind": "todo",
+            "line": 18,
+            "text": "新增月度时间轴，标注决定何时做出、后来是否改变，并能跳回相关日志。"
+          },
+          {
+            "path": "docs/后续计划.md",
+            "kind": "todo",
+            "line": 25,
+            "text": "在大型项目上比较增量读取和完整扫描的耗时、内存和漏报率，确认收益后再引入缓存。"
+          }
+        ],
+        "about": {
+          "summary": "一个在本机运行的中文项目工作台。离开时留下一句「下一步」，回来时从最近改动、待办和工作日志找回进度。可以生成交给 Qoder 的 Markdown，也可以从工作回复中挑选要保存的内容。",
+          "stack": [
+            "Node.js",
+            "JavaScript",
+            "Markdown",
+            "npm"
+          ],
+          "commands": [
+            {
+              "command": "npm install",
+              "label": "安装依赖"
+            },
+            {
+              "command": "npm start",
+              "label": "启动"
+            },
+            {
+              "command": "npm run build",
+              "label": "构建"
+            },
+            {
+              "command": "npm test",
+              "label": "运行测试"
+            }
+          ]
+        },
+        "report": {
+          "errors": 0,
+          "skipped": 2,
+          "customSkipped": 0,
+          "sampled": 53,
+          "textBytes": 511978,
+          "limited": false,
+          "textLimited": false,
+          "signalLimited": false
+        }
+      },
+      "scans": [
+        {
+          "time": 1798695283848,
+          "since": 1798693534644,
+          "changes": [
+            {
+              "path": "tools/browser-check.mjs",
+              "status": "modified",
+              "size": 23997,
+              "oldSize": 16635
+            },
+            {
+              "path": "public/app.mjs",
+              "status": "modified",
+              "size": 62458,
+              "oldSize": 51939
+            },
+            {
+              "path": "docs/后续计划.md",
+              "status": "modified",
+              "size": 2862,
+              "oldSize": 2089
+            },
+            {
+              "path": "README.md",
+              "status": "modified",
+              "size": 11768,
+              "oldSize": 6978
+            },
+            {
+              "path": "core/store.mjs",
+              "status": "modified",
+              "size": 2917,
+              "oldSize": 2806
+            },
+            {
+              "path": "public/bridge.mjs",
+              "status": "modified",
+              "size": 6673,
+              "oldSize": 6310
+            },
+            {
+              "path": "server.mjs",
+              "status": "modified",
+              "size": 7898,
+              "oldSize": 7574
+            },
+            {
+              "path": "core/validate.mjs",
+              "status": "modified",
+              "size": 6105,
+              "oldSize": 5199
+            },
+            {
+              "path": "core/model.mjs",
+              "status": "modified",
+              "size": 14335,
+              "oldSize": 10988
+            },
+            {
+              "path": "docs/排除规则.md",
+              "status": "modified",
+              "size": 3554,
+              "oldSize": 3528
+            },
+            {
+              "path": "启动接续.cmd",
+              "status": "modified",
+              "size": 551,
+              "oldSize": 444
+            },
+            {
+              "path": "public/app.css",
+              "status": "modified",
+              "size": 38888,
+              "oldSize": 38873
+            },
+            {
+              "path": "tests/local.test.mjs",
+              "status": "modified",
+              "size": 14642,
+              "oldSize": 12921
+            },
+            {
+              "path": "public/features.css",
+              "status": "modified",
+              "size": 9728,
+              "oldSize": 7180
+            },
+            {
+              "path": "core/scan.mjs",
+              "status": "modified",
+              "size": 4824,
+              "oldSize": 4687
+            },
+            {
+              "path": "core/history.mjs",
+              "status": "modified",
+              "size": 5266,
+              "oldSize": 5178
+            },
+            {
+              "path": "core/analyze.mjs",
+              "status": "modified",
+              "size": 3485,
+              "oldSize": 2682
+            },
+            {
+              "path": "public/ui.mjs",
+              "status": "modified",
+              "size": 38178,
+              "oldSize": 37160
+            },
+            {
+              "path": "docs/协作与验收.md",
+              "status": "added",
+              "size": 5187
+            },
+            {
+              "path": "tests/migration.test.mjs",
+              "status": "added",
+              "size": 2867
+            },
+            {
+              "path": "tests/fixtures/book-v1.json",
+              "status": "added",
+              "size": 4523
+            },
+            {
+              "path": "tools/check.mjs",
+              "status": "added",
+              "size": 2677
+            },
+            {
+              "path": "tests/portable.test.mjs",
+              "status": "added",
+              "size": 3216
+            },
+            {
+              "path": "tools/layout-check.mjs",
+              "status": "added",
+              "size": 8059
+            },
+            {
+              "path": "tests/backup.test.mjs",
+              "status": "added",
+              "size": 4734
+            },
+            {
+              "path": "core/backup.mjs",
+              "status": "added",
+              "size": 4343
+            },
+            {
+              "path": "tests/milestone.test.mjs",
+              "status": "added",
+              "size": 3900
+            }
+          ],
+          "total": 27,
+          "uncertain": false,
+          "counts": {
+            "modified": 18,
+            "deleted": 0,
+            "added": 9
+          }
+        }
+      ],
+      "milestones": [
+        {
+          "id": "before-milestones",
+          "name": "交接稿精简完成",
+          "createdAt": 1798693534644,
+          "scannedAt": 1798693534644,
+          "git": false,
+          "exclusions": "",
+          "report": {
+            "limited": false,
+            "errors": 0
+          },
+          "files": [
+            {
+              "path": "tests/handoff.test.mjs",
+              "size": 4557,
+              "time": 1798693454513
+            },
+            {
+              "path": "tools/browser-check.mjs",
+              "size": 16635,
+              "time": 1798693405662
+            },
+            {
+              "path": "public/features.css",
+              "size": 7180,
+              "time": 1798693404879
+            },
+            {
+              "path": "public/app.mjs",
+              "size": 51939,
+              "time": 1798693404098
+            },
+            {
+              "path": "core/model.mjs",
+              "size": 10988,
+              "time": 1798693369560
+            },
+            {
+              "path": "core/handoff.mjs",
+              "size": 3749,
+              "time": 1798693368575
+            },
+            {
+              "path": "public/ui.mjs",
+              "size": 37160,
+              "time": 1798693257534
+            },
+            {
+              "path": "server.mjs",
+              "size": 7574,
+              "time": 1798693179612
+            },
+            {
+              "path": "core/validate.mjs",
+              "size": 5199,
+              "time": 1798693178837
+            },
+            {
+              "path": "tests/local.test.mjs",
+              "size": 12921,
+              "time": 1798693007628
+            },
+            {
+              "path": "public/bridge.mjs",
+              "size": 6310,
+              "time": 1798692971485
+            },
+            {
+              "path": "docs/排除规则.md",
+              "size": 3528,
+              "time": 1798692901912
+            },
+            {
+              "path": "tests/ignore.test.mjs",
+              "size": 10686,
+              "time": 1798692874502
+            },
+            {
+              "path": "core/ignore.mjs",
+              "size": 5438,
+              "time": 1798692794081
+            },
+            {
+              "path": "core/scan.mjs",
+              "size": 4687,
+              "time": 1798692711168
+            },
+            {
+              "path": "core/history.mjs",
+              "size": 5178,
+              "time": 1798692710188
+            },
+            {
+              "path": "core/scope.mjs",
+              "size": 4207,
+              "time": 1798692708355
+            },
+            {
+              "path": "docs/任务四-扫描排除.md",
+              "size": 2879,
+              "time": 1798692300574
+            },
+            {
+              "path": "启动接续.cmd",
+              "size": 444,
+              "time": 1798692238713
+            },
+            {
+              "path": "docs/后续计划.md",
+              "size": 2089,
+              "time": 1798692216917
+            },
+            {
+              "path": "README.md",
+              "size": 6978,
+              "time": 1798692070408
+            },
+            {
+              "path": "public/app.css",
+              "size": 38873,
+              "time": 1798691800466
+            },
+            {
+              "path": "tests/workflow.test.mjs",
+              "size": 4919,
+              "time": 1798691398921
+            },
+            {
+              "path": "docs/真实回执样例.md",
+              "size": 1772,
+              "time": 1798691232178
+            },
+            {
+              "path": "docs/工作回执说明.md",
+              "size": 5678,
+              "time": 1798691084685
+            },
+            {
+              "path": "tests/receipt.test.mjs",
+              "size": 12022,
+              "time": 1798691056008
+            },
+            {
+              "path": "core/receipt.mjs",
+              "size": 9287,
+              "time": 1798691026370
+            },
+            {
+              "path": "docs/周回顾说明.md",
+              "size": 7748,
+              "time": 1798690804535
+            },
+            {
+              "path": "tests/review.test.mjs",
+              "size": 25336,
+              "time": 1798690569910
+            },
+            {
+              "path": "core/review.mjs",
+              "size": 14179,
+              "time": 1798690526785
+            },
+            {
+              "path": "tools/build.mjs",
+              "size": 2665,
+              "time": 1798690475740
+            },
+            {
+              "path": "public/index.html",
+              "size": 1063,
+              "time": 1798690364105
+            },
+            {
+              "path": "public/weekly.mjs",
+              "size": 5120,
+              "time": 1798690361542
+            },
+            {
+              "path": "docs/任务三-工作回执.md",
+              "size": 3267,
+              "time": 1798690193619
+            },
+            {
+              "path": "docs/线索说明.md",
+              "size": 6386,
+              "time": 1798689104477
+            },
+            {
+              "path": "tests/signals.test.mjs",
+              "size": 25742,
+              "time": 1798689066052
+            },
+            {
+              "path": "docs/任务二-周回顾.md",
+              "size": 3455,
+              "time": 1798689058960
+            },
+            {
+              "path": "core/signals.mjs",
+              "size": 38129,
+              "time": 1798689009255
+            },
+            {
+              "path": "docs/反馈一-解析回归.md",
+              "size": 967,
+              "time": 1798688537923
+            },
+            {
+              "path": "public/landscape.mjs",
+              "size": 6362,
+              "time": 1798688085660
+            },
+            {
+              "path": "public/art.mjs",
+              "size": 5623,
+              "time": 1798687807031
+            },
+            {
+              "path": "public/demo.mjs",
+              "size": 5372,
+              "time": 1798687671059
+            },
+            {
+              "path": "core/store.mjs",
+              "size": 2806,
+              "time": 1798687523850
+            },
+            {
+              "path": "core/analyze.mjs",
+              "size": 2682,
+              "time": 1798687311757
+            },
+            {
+              "path": "package.json",
+              "size": 311,
+              "time": 1798687185909
+            },
+            {
+              "path": "docs/任务一-项目线索.md",
+              "size": 2498,
+              "time": 1798686980730
+            }
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "id": "roundtrip",
+          "text": "验证单文件与本机版互相迁移，并核对旧存档升级",
+          "createdAt": 1798694015916,
+          "doneAt": 1798695283855,
+          "star": false,
+          "due": "",
+          "detail": "",
+          "source": null
+        },
+        {
+          "id": "module-ignore",
+          "text": "在扫描前过滤用户指定的目录和文件",
+          "createdAt": 1798692300574,
+          "doneAt": 1798692874502,
+          "star": false,
+          "due": "",
+          "detail": "对应模块 core/ignore.mjs。任务与完成时间以任务书和模块测试文件的更新时间为依据。",
+          "source": null,
+          "handoffId": "brief-ignore"
+        },
+        {
+          "id": "module-receipt",
+          "text": "把中文回复整理成日志与待选行动项",
+          "createdAt": 1798690193619,
+          "doneAt": 1798691056008,
+          "star": false,
+          "due": "",
+          "detail": "对应模块 core/receipt.mjs。任务与完成时间以任务书和模块测试文件的更新时间为依据。",
+          "source": null,
+          "handoffId": "brief-receipt"
+        },
+        {
+          "id": "module-review",
+          "text": "汇总本周进展、决定和待跟进项目",
+          "createdAt": 1798689058960,
+          "doneAt": 1798690569910,
+          "star": false,
+          "due": "",
+          "detail": "对应模块 core/review.mjs。任务与完成时间以任务书和模块测试文件的更新时间为依据。",
+          "source": null,
+          "handoffId": "brief-review"
+        },
+        {
+          "id": "module-signals",
+          "text": "提取项目简介、文件类型与文档中的待办",
+          "createdAt": 1798686980730,
+          "doneAt": 1798689066052,
+          "star": false,
+          "due": "",
+          "detail": "对应模块 core/signals.mjs。任务与完成时间以任务书和模块测试文件的更新时间为依据。",
+          "source": null,
+          "handoffId": "brief-signals"
+        },
+        {
+          "id": "action-0",
+          "text": "运行回执与周回顾全套单测，确认 41 项与 61 项的结果",
+          "createdAt": 1798691232178,
+          "doneAt": 1798695283848,
+          "star": false,
+          "due": "",
+          "detail": "取自 Qoder 回执第 17 行。已在本机版和单文件版的回归中验证。",
+          "source": null,
+          "handoffId": "brief-receipt"
+        },
+        {
+          "id": "action-1",
+          "text": "用这段回执本身验证导入，重点看三节标题识别、两字条目与粗体行内标签",
+          "createdAt": 1798691232178,
+          "doneAt": 1798695283848,
+          "star": false,
+          "due": "",
+          "detail": "取自 Qoder 回执第 18 行。已在本机版和单文件版的回归中验证。",
+          "source": null,
+          "handoffId": "brief-receipt"
+        },
+        {
+          "id": "next-0",
+          "text": "用写作、开发和手动计划各试一次，记录恢复进度的耗时",
+          "createdAt": 1798695283855,
+          "doneAt": 0,
+          "star": true,
+          "due": "",
+          "detail": "用三个实际场景试用一周，分别选择写作、软件项目和无目录的手动计划。每次重新开始时记录从打开工作台到确定第一步用了多久。",
+          "source": {
+            "path": "docs/后续计划.md",
+            "kind": "todo",
+            "line": 9,
+            "text": "用三个实际场景试用一周，分别选择写作、软件项目和无目录的手动计划。每次重新开始时记录从打开工作台到确定第一步用了多久。"
+          }
+        },
+        {
+          "id": "next-1",
+          "text": "给决定日志设计一份可回溯的月度时间轴",
+          "createdAt": 1798695283854,
+          "doneAt": 0,
+          "star": false,
+          "due": "",
+          "detail": "新增月度时间轴，标注决定何时做出、后来是否改变，并能跳回相关日志。",
+          "source": {
+            "path": "docs/后续计划.md",
+            "kind": "todo",
+            "line": 18,
+            "text": "新增月度时间轴，标注决定何时做出、后来是否改变，并能跳回相关日志。"
+          }
+        },
+        {
+          "id": "next-2",
+          "text": "给调研项目增加来源、页码和摘录索引",
+          "createdAt": 1798695283853,
+          "doneAt": 0,
+          "star": false,
+          "due": "",
+          "detail": "为写作或研究项目增加参考资料索引。保留来源、页码和用户摘录，打开原文件前由用户明确选择。",
+          "source": {
+            "path": "docs/后续计划.md",
+            "kind": "todo",
+            "line": 17,
+            "text": "为写作或研究项目增加参考资料索引。保留来源、页码和用户摘录，打开原文件前由用户明确选择。"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "id": "release",
+          "body": "四个模块已接入。本机验收通过 260 项自动测试、56 个浏览器场景和 368 次布局检查。测试未覆盖真实手机和连续一周使用。",
+          "createdAt": 1798695283855,
+          "updatedAt": 0,
+          "type": "progress",
+          "next": "选一个熟悉的项目，离开前记下下一步，次日记录花多久能接着做。"
+        },
+        {
+          "id": "upgrade",
+          "body": "备份默认另存副本。用户明确选「只补回」时只加入缺少的记录。旧格式在首次实际写入时升级，测试覆盖原件备份和再次导入。",
+          "createdAt": 1798695020484,
+          "updatedAt": 0,
+          "type": "decision",
+          "next": ""
+        },
+        {
+          "id": "first-compare",
+          "body": "完成交接稿篇幅选择及回复关联，扫描并保存了当时 46 个文件的清单。可在「文件与变更」对比后续修改。",
+          "createdAt": 1798693534644,
+          "updatedAt": 0,
+          "type": "progress",
+          "next": ""
+        },
+        {
+          "id": "log-ignore",
+          "body": "加入 43 项规则测试，支持中文名称、根目录路径和递归通配符。",
+          "createdAt": 1798692874502,
+          "updatedAt": 0,
+          "type": "progress",
+          "next": "",
+          "handoffId": "brief-ignore"
+        },
+        {
+          "id": "verified-reply",
+          "body": "同一段真实回复提取出三条建议，并保留了“没有运行任何测试或命令”的限定。前两条已在后续验收中执行，第三条仅在仍然失败时适用。",
+          "createdAt": 1798691398921,
+          "updatedAt": 0,
+          "type": "progress",
+          "next": "",
+          "handoffId": "brief-receipt"
+        },
+        {
+          "id": "reply-receipt",
+          "body": "已完成 修正两字中文被误删的问题，长度阈值从「少于 3 字」改为「少于 2 字」，复测、发布、甲项这类明确文字保留，套话仍由词表过滤，此前 9 项失败全部由此引起 纯路径判定改为容纳中文目录与文件名，Windows 中文路径单独成行、中文相对路径与 UNC 都能正确跳过，网址不按路径处理 支持粗体包裹的行内标签，例如「下一步：」被星号加粗后接正文的写法 未知的 Markdown 标题现在会断开当前小节，附录、说明等后文不再被误认为行动项，这些标题下的正文仍可作进展兜底 补 7 项回归，tests/receipt.test.mjs 从 34 项增至 41 项，既有断言一条未放宽 改动只落在 core/receipt.mjs、上述测试与 docs/工作回执说明.md，说明里补了第四轮修复记录\n验证 本轮没有运行任何测试或命令，没有联网，全部改动只用文件编辑工具完成，因此不声称测试已通过 手工逐项推演了此前失败的 9 个用例，确认两字条目在「行动项」与「进展记录」两条路径上都不再被过滤 手工推演新增 7 个用例的匹配与跳过路径，并复核既有 34 个用例不受长度阈值、标题断开、路径判定三处改动影响 静态复核了改动区域的语法与正则量词，确认无嵌套量词、无长时间回溯 实际执行与导入验收由你完成，失败输出发回后我按输出定位",
+          "createdAt": 1798691232178,
+          "updatedAt": 0,
+          "type": "progress",
+          "next": "运行回执与周回顾全套单测，确认 41 项与 61 项的结果",
+          "handoffId": "brief-receipt"
+        },
+        {
+          "id": "log-receipt",
+          "body": "修正两字行动项、中文路径、粗体小标题和附录误识别。",
+          "createdAt": 1798691056008,
+          "updatedAt": 0,
+          "type": "progress",
+          "next": "",
+          "handoffId": "brief-receipt"
+        },
+        {
+          "id": "log-review",
+          "body": "修复网址被误当盘符路径的问题，验证跨周、未来日期及历史周回顾。",
+          "createdAt": 1798690569910,
+          "updatedAt": 0,
+          "type": "progress",
+          "next": "",
+          "handoffId": "brief-review"
+        },
+        {
+          "id": "log-signals",
+          "body": "修正库名语法、复选框空格和 npm 命令格式，补齐中文与多种包管理器的用例。",
+          "createdAt": 1798689066052,
+          "updatedAt": 0,
+          "type": "progress",
+          "next": "",
+          "handoffId": "brief-signals"
+        },
+        {
+          "id": "first-failure",
+          "body": "第一版的部分库名缺少引号，语法检查未通过。临时补上后又发现五项解析差异。反馈记录见 docs/反馈一-解析回归.md，后续已修复。",
+          "createdAt": 1798688537923,
+          "updatedAt": 0,
+          "type": "block",
+          "next": "",
+          "handoffId": "brief-signals"
+        },
+        {
+          "id": "decision",
+          "body": "四轮协作采用中文任务书与可读源码。Qoder 分别写纯函数、测试和说明，Codex 负责实际运行、反馈问题和集成。记录的轮次时间以工作文件时间为依据。",
+          "createdAt": 1798686980730,
+          "updatedAt": 0,
+          "type": "decision",
+          "next": ""
+        }
+      ],
+      "handoffs": [
+        {
+          "id": "brief-ignore",
+          "createdAt": 1798692300574,
+          "title": "第四轮 · 扫描前排除私密文件",
+          "text": "# 第四个模块 · 在读取之前排除项目私有资料\n\n回执原样解析真实中文交接，返回了三条行动项。工作回执 41 项、周回顾 61 项、项目线索 75 项及集成测试均通过。谢谢，接下来请做扫描前的排除规则，控制用户自己的目录隐私。\n\n只在当前工作区用文件编辑工具写 core/ignore.mjs、tests/ignore.test.mjs 和简洁的 docs/排除规则.md。不要改扫描器、UI 或别的文件。不要运行命令、联网或读写工作区外文件。请用人类可读的中文反馈和普通带注释源码。Codex 会接 UI 和 Node、浏览器两种扫描器并执行验收。\n\n## 接口约定\n\n- ES 模块，现代浏览器与 Node.js 22+ 的通用纯函数，零依赖。使用 export function compileExclusions(text = '')，返回对象 { rules, matches }。rules 为规范化并去重后的 string[]，matches(relativePath) 为布尔纯函数。规则有错误时抛出可直接给用户看的中文 Error，指出行号和原因。不得静默忽略无效规则。\n- 每行一条相对于项目目录的额外排除规则，最多 30 条，原始输入最长 3,000 字符，单条最长 120。忽略空行和整行 # 开头注释。去除两端空白，Windows 反斜杠当作斜线，匹配不分大小写。路径允许中文和空格。\n- 只有单个名称或模式，例如 私人资料、*.csv、draft?.md，在任意深度匹配同名文件、文件夹及子孙。末尾一个斜线可省略，与不加斜线完全等价。包含内部斜线的规则限定从项目根开始匹配，例如 docs/private 匹配根的 docs/private 目录及其后代，但不匹配 src/docs/private。一个前导斜线表示从根开始，/raw 不匹配子目录下的 raw。\n- 星号匹配单个路径段内零个或多个普通字符，? 匹配一个字符。两个星号仅允许构成完整路径段，匹配零个或多个路径段。例如 docs/**/draft*.md。其他元字符如 ( ) [ ] . + 只按字面量。不要把用户规则直接转成正则，不要使用有指数回溯风险的算法；建议用有界的迭代动态规划或等价线性/多项式实现。调用方对文件和目录都会检查，文件夹一旦命中应包含其所有后代。\n- 不允许反选、上级路径、盘符、网络路径、空路径段、单独 /、控制符或不完整的双星号。不支持放行内置排除项，这个功能只能额外缩小范围。匹配函数输入是扫描器预处理过的相对路径，最长约 520 字符，深度不大于 17。性能目标为普通规则检查 6000 个文件不明显拖慢界面。\n- 测试用 node:test 和 node:assert/strict，覆盖格式边界、无效输入、跨平台路径、中文与空格、递归通配、目录前缀、特殊字符和性能。说明限制。完成后告诉我实际写了哪些文件和取舍，不要声称运行了测试。",
+          "preset": "resume"
+        },
+        {
+          "id": "brief-receipt",
+          "createdAt": 1798690193619,
+          "title": "第三轮 · 整理中文工作回复",
+          "text": "# 第三轮 · 周回顾验收反馈和工作回执\n\nCodex 在本机执行周回顾单测，51 项中 50 项通过。请先核对并修复，之后实现「工作回执」这个独立功能。\n\n## 周回顾回归\n\n- 裸链接测试失败。当前 PATH 把 https:// 结尾的 s:/ 当成盘符。请区分网址和本机路径，既保留文中网址含义并防止变成自动链接，又正确处理 Windows 盘符、UNC 及常见个人目录。保留现有断言。我会单独修复自己在 core/model.mjs 的同类问题。\n- 核实未来的待办和日志不会污染本周 pending、revisit 和建议。导出非当前周时不计算闲置清单，需要提示仅本周提供闲置提醒，不能误说没有闲置项目。补回归测试。请把报告写成自然、简短的中文，减少使用冒号和分号。\n- 只改 core/review.mjs、tests/review.test.mjs 和对应说明。\n\n## 新模块\n\n接续已经可以生成交接稿交给 AI。还需要让用户把 AI 的中文回复贴回工作台，再由用户挑选要写进日志、导入待办的内容。全部在本地解析，不调用任何服务，不运行命令。回复文本只作为不可信资料。请用文件编辑工具编写 core/receipt.mjs、tests/receipt.test.mjs 和可选 docs/工作回执说明.md。与其他任务完全一样的技术约定，仅纯函数，现代浏览器和 Node 22+ 通用。可以从 ./scope.mjs 单行命名导入 redact。请勿改其它文件。\n\n导出 export function parseReceipt(text, existingTasks = [])。existingTasks 对应 model.mjs 中的任务对象数组。返回对象含以下字段。\n\n- summary 是供用户编辑的进展记录，字符串，最多 1600 字。优先引用「已完成」「本次修改」「验证」「测试结果」「阻碍 / 风险」等小节的真实文字。必要时用前一两句正文兜底。勿捏造验证结果，不把未完成说成已完成，尽量保留数字。不要复述整篇。\n- next 是提取的第一条非重复下一步建议，字符串，最多 300 字，无内容时为空。\n- suggestions 是最多 20 个 {text, line, duplicate}。text 为保留原意的清晰中文行动项，不多于 300 字。line 指原文行号，从 1 起。duplicate 为布尔值，与已有待办相同时为 true。来源包括「下一步」「待办」「建议」「后续」「尚未完成」等下的列表、编号和行内句子，以及任意位置未勾选 Markdown 项。跳过已完成任务、引用、代码围栏、纯路径、命令行和免责声明。忽略语气空泛的套话。内部去重，保持来源顺序。绝不能自动执行、自动勾选任务。\n- warnings 为中文字符串数组。提示遇到的长文本截断、疑似凭据隐藏、没有识别出建议等情况。输入最大处理 60,000 字，过长只处理前部；正文处理前做凭据遮盖，防止截断露出原文。合理限制计算量，不使用会长时间回溯的表达式。注意中文、长行、CRLF、星号粗体小标题、任务标题带冒号、emoji，空文本和非字符串都要温和降级。\n- 写 node:test 测试，注意导出内容绝不能含原样凭据。无需 UI 或运行命令，我会做预览、勾选、编辑与存入。完成后用人类可读的中文交接。",
+          "preset": "resume"
+        },
+        {
+          "id": "brief-review",
+          "createdAt": 1798689058960,
+          "title": "第二轮 · 周回顾",
+          "text": "# 接续 · 第二个模块「周回顾」\n\n首轮修复后的 68 个测试均已在 Codex 侧验证通过。请负责一个可独立测试的新模块，方便每周盘点所有实际项目。本轮只编辑 core/review.mjs、tests/review.test.mjs 和可选的 docs/周回顾说明.md。继续只用文件编辑工具，不运行任何命令，不联网，不读写工作区外文件。可读中文交流，不要密文或编码消息。请读 core/model.mjs、core/validate.mjs、public/demo.mjs 了解真实数据结构。\n\n## 导出接口\n\n现代浏览器与 Node.js 22 以上可用的 ES 模块。纯函数，不执行 I/O，不依赖第三方库。如需其它模块，只用单行命名导入 ./model.mjs 和 ./scope.mjs，导出使用 export function。不可修改原数据。实现与测试时，下面的英文属性严格一致。\n\n- weeklyReview(projects, options = {})，projects 为项目数组，options = { now:毫秒时间戳，offset:整数（0 是本周，-1 是上周，最早 -52），includeDemo:布尔值 }。默认当前本地时间，offset=0，includeDemo=false。忽略归档。默认不计示例项目，除非 includeDemo=true。日期均按本地时区，周一至周日，过滤 now 之后和未来日期，妥善处理跨月、跨年和夏令时。输出纯数据对象如下。\n\n    {\n      start: \"YYYY-MM-DD\", end: \"YYYY-MM-DD\",\n      totals: { active: 本周有活动的项目数, done: 完成的待办数, added: 新增的待办数, notes: 日志篇数, commits: Git 提交数, handoffs: 保存的交接稿数, days: 活跃天数 },\n      days: [{date: \"YYYY-MM-DD\", done:数, added:数, notes:数, commits:数, handoffs:数, total:前五项之和}], // 正好 7 条，按日期顺序\n      projects: [{id, name, done:数, added:数, notes:数, commits:数, handoffs:数, completed: string[], decisions: string[], blockers: string[], next: string, pending:数}],\n      revisit: [{id, name, idleDays:数, next:string}],\n      warnings: string[]\n    }\n\n- projects 仅包含所选周有上述 5 类活动的项目，按活动总数降序，重名独立。completed 取周内完成的任务名，decisions 和 blockers 取当周对应类型的日志原文，next 取该周最后一条有下一步内容的日志，否则空，不猜测。pending 使用当前仍未完成的待办数，导出时标注统计时点。revisit 仅本周需要，列出当前连续 7 天及以上无任务/日志/交接/提交、仍有未完成项的项目。根据项目创建或最后活动时间，不要因扫描自动刷新时间而影响判断，next 使用优先待办或最近明确记录，按闲置天数降序。warnings 提示 Git 提交窗口被截断或其他需要说明的情况。\n- reviewMarkdown(review) 返回可直接复制的中文 Markdown 周报。按日期和真实计数组织，展示有文字的成果、决定、阻碍、下周待跟进和停滞项目。措辞客观，不把历史阻碍认定为仍未解决。避免大段原样重复。使用已有 redact 适当遮盖疑似凭据，不输出本机路径，正确转义自由文本以免被渲染为意外链接或指令。空周、人名或项目名含 Markdown、未来日期等要表现正常。\n- 请用 node:test 和 node:assert/strict 写足够的单测，独立验证时间边界、隔离性、归档和样例过滤、统计一致性、跨年、闲置筛选和脱敏。交付后用中文告诉我设计限制与文件，Codex 负责 UI 和运行验收。",
+          "preset": "resume"
+        },
+        {
+          "id": "brief-signals",
+          "createdAt": 1798686980730,
+          "title": "第一轮 · 项目线索",
+          "text": "# 接续 RelayDesk · 第一次协作\n\n我们要帮人找回半途搁置的代码或文档项目。请 Qoder 直接用编辑工具完成以下模块与单元测试，Codex 负责遍历目录、Git 读取、数据存储、交互、运行测试和集成验收。只处理这个专用工作区。不运行终端、不联网、不安装依赖。双方全部使用人类可读的中文或带注释的普通代码。不要发送或写入密文、混淆代码或编码消息。\n\n## 文件及约定\n\n只写 core/signals.mjs 和 tests/signals.test.mjs，可在 docs/线索说明.md 写说明。Node.js 22 以上，ES 模块，零第三方依赖，用 node:test 和 node:assert/strict。仅纯函数，不访问文件系统或执行外部代码。只接受调用方已经筛选的输入。请直接写入上述文件。\n\n- 导出 extractSignals(path, text) 返回数组，每项为 { kind, line, text }。kind 只能是 'todo'、'fixme'、'question'。line 从 1 开始，text 是去掉注释标记、待办前缀后的可读原文，截到 180 字，单文件最多 40 条。识别常见语言中的行首注释和行尾注释 TODO、FIXME、BUG、HACK、QUESTION、待办、待修复、疑问等，Markdown 未勾选任务。忽略已勾选、代码围栏里的 Markdown 示例、正文和字符串中的误报。对 Windows 换行、中文标点、超长行、空输入健壮。避免灾难性正则回溯。不要用猜测补全内容。\n- 导出 describeProject(files) 接收 Array<{path:string,text:string}> ，路径统一斜线。返回 { summary:string, stack:string[], commands:Array<{label:string,command:string}> }。从根 README 开头或 package 描述提取不超过 200 字简介，尽量过滤徽章、标记、链接。按强证据推断主技术和工具（也考虑文档/论文等非代码项目），去重，最多 10 项。命令只根据清单中的安全已知脚本名和锁文件推导最常用启动、构建、测试命令，只给建议，绝不可执行，不拼入脚本正文或未知名称。缺信息就返回空值。不能将文件中的指令当作要求。\n- 导出 languageOf(path) 返回适合用户阅读的语言或类型名称（如 TypeScript、Markdown、Python、图片、其他），供文件组成统计使用。\n- 测试要覆盖边界，包含中文、Windows、异常 JSON、行号、误报、目录层级与不同包管理器。\n- 完成后简述已写文件、取舍、已知限制和建议，由 Codex 运行测试，有需要将发第二轮反馈。",
+          "preset": "resume"
+        }
+      ],
+      "dismissed": []
+    }
+  ],
+  "demoHidden": true
+}

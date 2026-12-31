@@ -11,3 +11,36 @@ projects.json
 backups/
 test-results/
 playwright-report/
+
+# 本机配置、缓存及发布产物
+.vscode/
+.idea/
+.qoder/
+.venv/
+__pycache__/
+*.pyc
+*.tsbuildinfo
+*.zip
+*.pem
+*.key
+*.p12
+*.pfx
+*.local
+*.local.*
+*.sqlite*
+*.bak
+coverage/
+artifacts/
+.npmrc
+
+# 用户存档、导出文件和临时写入文件
+projects-????-??-??.json
+接续-工作台备份-*.json
+接续-周报-*.md
+*-手记-????-??-??.md
+*-快照对比-????-??-??.md
+*-继续开发-????-??-??.md
+*-代码审查-????-??-??.md
+*-进展小结-????-??-??.md
+接续工作台.html
+RelayDesk-v*.html
